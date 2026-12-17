@@ -24,6 +24,6 @@ sign_framework() {
 }
 
 FRAMEWORKS="${APP_BUNDLE}/Frameworks"
-for name in facerecognitionsdk FacePluginSDK FacePPlugin FaceDetect; do
+for name in facerecognitionsdk; do
   sign_framework "${FRAMEWORKS}/${name}.framework"
 done

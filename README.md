@@ -100,14 +100,10 @@ The project references the AAR, and compiles `FaceBridge.java`, only when that f
 **[Download from the iOS release](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-iOS/releases/tag/latest)**
 
 ```text
-src/FaceRecognition.Net.Maui/Platforms/iOS/Frameworks/
-├── facerecognitionsdk.framework
-├── FacePluginSDK.framework
-├── FacePPlugin.framework
-└── FaceDetect.framework
+src/FaceRecognition.Net.Maui/Platforms/iOS/Frameworks/facerecognitionsdk.xcframework
 ```
 
-Device arm64 only. Each framework is linked only when that folder is present.
+Device arm64 only. Copy `facerecognitionsdk.xcframework` into that folder. The project links it when the folder is present.
 
 ## Run the demo
 
@@ -199,7 +195,7 @@ You integrate from **this repository** — there is no NuGet package, and no pac
 
 1. Clone this repository and add `src/FaceRecognition.Net.Maui` to your solution, or copy `FaceSdk.cs` and the platform file for the target you ship.
 2. Android: add `facerecognitionsdk.aar` as an `AndroidLibrary`, and keep `FaceBridge.java` on the compile classpath.
-3. iOS: add `facerecognitionsdk.framework`, `FacePluginSDK.framework`, `FacePPlugin.framework`, and `FaceDetect.framework` as `NativeReference` items with `ForceLoad`.
+3. iOS: add `facerecognitionsdk.xcframework` as a `NativeReference` with `ForceLoad`.
 4. Set **your** application ids and request a license for them.
 5. Keep engine calls off the UI thread — `SdkGate` already serializes them.
 6. Add camera and photo permissions for both platforms.

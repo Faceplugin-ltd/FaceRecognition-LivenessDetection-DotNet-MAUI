@@ -50,29 +50,8 @@
 		<AndroidJavaSource Include="Platforms\Android\java\**\*.java" />
 	</ItemGroup>
 
-	<ItemGroup Condition="'$(TargetFramework)' == 'net8.0-ios' and Exists('Platforms\iOS\Frameworks\facerecognitionsdk.framework')">
-		<NativeReference Include="Platforms\iOS\Frameworks\facerecognitionsdk.framework">
-			<Kind>Framework</Kind>
-			<SmartLink>False</SmartLink>
-			<ForceLoad>True</ForceLoad>
-		</NativeReference>
-	</ItemGroup>
-	<ItemGroup Condition="'$(TargetFramework)' == 'net8.0-ios' and Exists('Platforms\iOS\Frameworks\FacePluginSDK.framework')">
-		<NativeReference Include="Platforms\iOS\Frameworks\FacePluginSDK.framework">
-			<Kind>Framework</Kind>
-			<SmartLink>False</SmartLink>
-			<ForceLoad>True</ForceLoad>
-		</NativeReference>
-	</ItemGroup>
-	<ItemGroup Condition="'$(TargetFramework)' == 'net8.0-ios' and Exists('Platforms\iOS\Frameworks\FacePPlugin.framework')">
-		<NativeReference Include="Platforms\iOS\Frameworks\FacePPlugin.framework">
-			<Kind>Framework</Kind>
-			<SmartLink>False</SmartLink>
-			<ForceLoad>True</ForceLoad>
-		</NativeReference>
-	</ItemGroup>
-	<ItemGroup Condition="'$(TargetFramework)' == 'net8.0-ios' and Exists('Platforms\iOS\Frameworks\FaceDetect.framework')">
-		<NativeReference Include="Platforms\iOS\Frameworks\FaceDetect.framework">
+	<ItemGroup Condition="'$(TargetFramework)' == 'net8.0-ios' and Exists('Platforms\iOS\Frameworks\facerecognitionsdk.xcframework')">
+		<NativeReference Include="Platforms\iOS\Frameworks\facerecognitionsdk.xcframework">
 			<Kind>Framework</Kind>
 			<SmartLink>False</SmartLink>
 			<ForceLoad>True</ForceLoad>
